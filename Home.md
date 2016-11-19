@@ -2,7 +2,8 @@ Documentation for Kala, the Opensource Android (and possibly iOS, Universal Wind
 
 
 # Page size
-`CreateGrid(5, 3); //Columns, Rows`
+Columns / Rows
+`CreateGrid(5, 3);
 
 # Numeric "Widget"
 First two integers are column / row in grid, Heading, min in range, max in range, value, subtext, icon file.
