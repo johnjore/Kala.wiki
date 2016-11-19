@@ -1,7 +1,7 @@
 Documentation for Kala, the Opensource Android (and possibly iOS, Universal Windos, Windows 8.1 and WinPhone 8.1) openHAB client.
 
 
-# Page size
+# Screen Size
 Columns / Rows
 `CreateGrid(5, 3);
 
